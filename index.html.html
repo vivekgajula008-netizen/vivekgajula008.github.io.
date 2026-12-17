@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gajula Vivek, Data Science Portfolio</title>
+<meta name="claude:search" content="Portfolio of Gajula Vivek, a data science undergraduate, with a 3D wave of data points behind it. Covers projects, skills, education, certifications and contact links.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f1f3ff;--ink:#14123a;--soft:#4b4a73;--card:#ffffffd9;--a:#5a3ee0;--b:#b85c00;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0d0b26;--ink:#eef0ff;--soft:#b4b4dc;--card:#19163dd9;--a:#8f7bff;--b:#ffb454}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0d0b26;--ink:#eef0ff;--soft:#b4b4dc;--card:#19163dd9;--a:#8f7bff;--b:#ffb454}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Figtree,system-ui,sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+main,nav{position:relative;z-index:1;max-width:1000px;margin:auto;padding:0 22px}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1;margin:0 0 14px}
+h1{font-size:clamp(3rem,10vw,6.5rem);font-weight:800;letter-spacing:-.03em}
+h2{font-size:2.2rem}h3{font-size:1.3rem}
+a{color:var(--a)}
+nav{display:flex;flex-wrap:wrap;gap:20px;padding-top:18px}
+nav a{color:var(--ink);text-decoration:none;font-weight:600}
+header{min-height:85vh;display:grid;grid-template-columns:1.5fr 1fr;gap:30px;align-items:center}
+.btn{display:inline-block;padding:11px 22px;border-radius:40px;background:var(--a);color:var(--bg);font-weight:600;text-decoration:none;margin:8px 10px 0 0}
+.photo{aspect-ratio:4/5;border-radius:28px;background:linear-gradient(150deg,var(--a),var(--b));display:grid;place-items:center;font:800 6rem 'Bricolage Grotesque',sans-serif;color:var(--bg);box-shadow:0 30px 60px #0006;overflow:hidden;width:100%;max-width:320px;margin:auto}
+.photo img{width:100%;height:100%;object-fit:cover}
+section{padding:60px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
+.card{background:var(--card);border-radius:20px;padding:26px;border-top:3px solid var(--b)}
+.tilt{transition:transform .15s}
+.card p,.card ul{color:var(--soft);margin:0}
+ul{padding-left:18px}
+footer{padding:60px 0 40px}
+@media(max-width:700px){header{grid-template-columns:1fr;padding-top:30px}}
+</style>
+</head>
+<body>
+<canvas id="c" aria-hidden="true"></canvas>
+<nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<main>
+<header>
+<div><h1>Gajula Vivek</h1>
+<p>Data science undergraduate in Ballari. I build predictive models, dashboards and full-stack web apps. Looking for an internship.</p>
+<a class="btn" href="#projects">See my projects</a><a class="btn" href="#contact">Contact me</a></div>
+<div class="photo tilt">GV</div>
+</header>
+<section id="about"><h2>About me</h2>
+<p>I have a strong foundation in programming, statistics and machine learning. I enjoy analysing complex data, building models and turning results into clear charts that help people decide.</p></section>
+<section id="projects"><h2>Projects</h2><div class="grid">
+<article class="card tilt"><h3>Online hotel booking and management system</h3><p>Academic project, 2024</p><ul><li>Full-stack app with HTML, CSS, JavaScript, Bootstrap and MySQL</li><li>Booking, payment and admin modules, responsive design</li><li>Optimised database and secured user login</li></ul></article>
+<article class="card tilt"><h3>Sales dashboard</h3><p>Academic project</p><ul><li>Interactive dashboards in Power BI</li><li>Insights on sales and customer trends</li></ul></article>
+</div></section>
+<section id="skills"><h2>Skills</h2><div class="grid">
+<div class="card tilt"><h3>Programming</h3><p>Python, R, SQL, JavaScript, C, C++</p></div>
+<div class="card tilt"><h3>Data science</h3><p>Machine learning, data cleaning, model evaluation</p></div>
+<div class="card tilt"><h3>Web and databases</h3><p>HTML, CSS, Bootstrap, MySQL, database design, login and session management, full-stack integration</p></div>
+<div class="card tilt"><h3>Tools</h3><p>Jupyter Notebook, Tableau, Power BI, GitHub</p></div>
+<div class="card tilt"><h3>Working with people</h3><p>Problem-solving, teamwork, communication</p></div>
+</div></section>
+<section id="education"><h2>Education and certificates</h2><div class="grid">
+<div class="card"><h3>B.E. in Data Science</h3><p>RYMEC, Ballari. Expected 2027</p><h3 style="margin-top:20px">Pre-University Course</h3><p>Sri Chaitanya PU College, Ballari. 2023</p></div>
+<div class="card"><h3>Certifications</h3><ul><li>Google Data Analytics</li><li>IBM Introduction to Data Analytics (Coursera)</li><li>IBM SkillsBuild</li><li>freeCodeCamp Scientific Computing with Python</li><li>Kaggle: Python, Machine Learning, Data Visualization</li><li>HackerRank Java (Basic)</li></ul></div>
+</div></section>
+<footer id="contact"><h2>Let’s work together</h2>
+<p>Email <a href="mailto:vivekgajula008@gmail.com">vivekgajula008@gmail.com</a></p>
+<a class="btn" target="_blank" rel="noopener" href="https://github.com/vivekgajula008/vivek">GitHub</a><a class="btn" target="_blank" rel="noopener" href="https://www.linkedin.com/in/vivekgajula008">LinkedIn</a></footer>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!still)document.querySelectorAll('.tilt').forEach(e=>{
+e.onpointermove=v=>{const r=e.getBoundingClientRect();e.style.transform=`perspective(700px) rotateY(${((v.clientX-r.left)/r.width-.5)*12}deg) rotateX(${(.5-(v.clientY-r.top)/r.height)*12}deg)`};
+e.onpointerleave=()=>e.style.transform=''});
+if(window.THREE)try{
+const R=new THREE.WebGLRenderer({canvas:c,alpha:true,antialias:true}),S=new THREE.Scene(),C=new THREE.PerspectiveCamera(60,1,.1,100);
+const N=70,p=new Float32Array(N*N*3),col=new Float32Array(N*N*3),A=new THREE.Color('#8f7bff'),B=new THREE.Color('#ffb454');
+for(let i=0;i<N*N;i++){p[i*3]=(i%N-N/2)*.5;p[i*3+2]=(Math.floor(i/N)-N/2)*.5;A.clone().lerp(B,(i%N)/N).toArray(col,i*3)}
+const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(p,3));g.setAttribute('color',new THREE.BufferAttribute(col,3));
+S.add(new THREE.Points(g,new THREE.PointsMaterial({size:.08,vertexColors:true,transparent:true,opacity:.7})));
+let mx=0,my=0;addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+const size=()=>{R.setPixelRatio(Math.min(devicePixelRatio,2));R.setSize(innerWidth,innerHeight,false);C.aspect=innerWidth/innerHeight;C.updateProjectionMatrix()};
+const draw=t=>{for(let i=0;i<N*N;i++){const x=p[i*3],z=p[i*3+2];p[i*3+1]=Math.sin(x*.5+t*.0007)*Math.cos(z*.4+t*.0005)*1.4}
+g.attributes.position.needsUpdate=true;C.position.set(mx*6,5-my*3+scrollY*.001,13);C.lookAt(0,0,0);R.render(S,C)};
+size();addEventListener('resize',()=>{size();draw(0)});
+if(still)draw(0);else R.setAnimationLoop(draw);
+}catch(e){}
+</script>
+</body>
+</html>
